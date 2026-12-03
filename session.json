@@ -1,0 +1,31 @@
+{
+ "title": "Checking an assistant's answers about order data (local stand-in + local checks)",
+ "out": "docs/transcript.md",
+ "steps": [
+  {
+   "heading": "Questions about the data"
+  },
+  {
+   "say": "Here are tea-shop order totals by month and region (made up): Mar North 1,240, Mar South 980, Apr North 1,410, Apr South 1,150, May North 1,620, May South 1,390. Which month and region did best, and what's the overall growth from March to May?"
+  },
+  {
+   "heading": "Proving the answers"
+  },
+  {
+   "say": "For each number you gave, write the spreadsheet formula I'd use to check it, assuming the data is in columns A (month), B (region), C (sales)."
+  },
+  {
+   "heading": "A chart"
+  },
+  {
+   "say": "Describe a monthly sales chart with a region filter and how to build it in a spreadsheet, step by step."
+  },
+  {
+   "heading": "My own sheet"
+  },
+  {
+   "say": "I also track my running: date, km, minutes. What three questions would you ask of that sheet, and what check-formula goes with each answer?"
+  }
+ ],
+ "note": "A local chat app on my own Ollama model stands in for the vendor product named in the title. Every prompt, name and dataset here is mine and fictional; the vendor connectors, schedules and live web search are not reproduced, so this is a partial run."
+}

@@ -1,0 +1,5 @@
+best month+region: May North = 1620   =INDEX(A2:A7, MATCH(MAX(C2:C7), C2:C7, 0)) & " " & INDEX(B2:B7, MATCH(MAX(C2:C7), C2:C7, 0))
+Mar total = 2220   =SUMIF(A2:A7, "Mar", C2:C7)
+Apr total = 2560   =SUMIF(A2:A7, "Apr", C2:C7)
+May total = 3010   =SUMIF(A2:A7, "May", C2:C7)
+Mar->May growth = 35.6%   =SUMIF(A2:A7,"May",C2:C7)/SUMIF(A2:A7,"Mar",C2:C7)-1
